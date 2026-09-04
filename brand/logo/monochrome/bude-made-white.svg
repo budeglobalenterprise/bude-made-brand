@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" width="800" height="240" fill="none">
+  <g transform="translate(48, 36)">
+    
+    <g id="maker-symbol">
+      <path d="M 84 20 L 140 52 L 84 84 L 28 52 Z" fill="#FFFFFF" />
+      <path d="M 28 52 L 84 84 L 84 148 L 28 116 Z" fill="#DDDDDD" />
+      <path d="M 84 84 L 140 52 L 140 116 L 84 148 Z" fill="#AAAAAA" />
+      <path d="M 84 48 L 116 66 L 84 84 L 52 66 Z" fill="#000000" />
+      <path d="M 52 66 L 84 84 L 84 122 L 52 104 Z" fill="#FFFFFF" />
+      <path d="M 84 84 L 116 66 L 116 104 L 84 122 Z" fill="#CCCCCC" />
+      
+    </g>
+  </g>
+  <g transform="translate(240, 72)">
+    <text x="0" y="52" font-family="'Plus Jakarta Sans', sans-serif" font-size="52" font-weight="800" fill="#FFFFFF" letter-spacing="2">
+      BUDE MADE
+    </text>
+    <text x="4" y="90" font-family="'Inter', sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" letter-spacing="3.5" text-transform="uppercase">
+      Find it. Download it. Get it made.
+    </text>
+  </g>
+</svg>

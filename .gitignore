@@ -1,0 +1,41 @@
+﻿# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary & Autosaves
+*.tmp
+*.temp
+*.bak
+*.autosave
+*~
+
+# Adobe temporary
+*.psd~
+*.ai~
+
+# Blender backups
+*.blend1
+*.blend2
+
+# Cache & Build
+.cache/
+temp/
+tmp/
+
+# Node tooling if brand site / build tools are added later
+node_modules/
+dist/
+build/
+.next/
+
+# Environment files
+.env
+.env.*
+!.env.example
