@@ -70,15 +70,15 @@ A sculptural, volumetric form inspired by two embracing curves that flow upward 
 
 ### 6. Symbol Only
 - **Description:** The sculptural mark used without any accompanying typography. Available in 3D, flat, and monochrome treatments.
-- **Use:** Social media profile pictures, loading spinners, pattern fills, branded hardware engravings.
-- **File:** `symbol-only/bude-made-symbol-3d.jpg`
+- **Use:** Social media profile pictures, loading spinners, pattern fills, branded hardware engravings, app icons.
+- **File:** `symbol-only/bude-made-symbol-3d.jpg` (3D Mockup), `symbol-only/bude-made-symbol.png` (Transparent PNG)
 
 ![Symbol Only](symbol-only/bude-made-symbol-3d.jpg)
 
 ### 7. Horizontal / Inline
 - **Description:** The horizontal brand lockup with the maker symbol on the left and typography + tagline horizontally aligned on the right.
 - **Use:** Website headers, email signatures, letterheads, horizontal banner displays.
-- **File:** `horizontal/bude-made-horizontal.jpg`
+- **File:** `horizontal/bude-made-horizontal.jpg` (Mockup), `horizontal/bude-made-logo.png` (Transparent PNG)
 
 ![Horizontal Lockup](horizontal/bude-made-horizontal.jpg)
 
