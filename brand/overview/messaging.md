@@ -1,4 +1,4 @@
-﻿# BUDE MADE — Core Brand Messaging
+# BUDE MADE — Core Brand Messaging
 
 ## Taglines & Slogans
 
@@ -10,6 +10,15 @@
 - **Fabrication Focused:** *"From CAD screen to your hands in days."*
 - **Maker Launch:** *"Back the batch. Bring it to life."*
 - **Ecosystem Slogan:** *"The Decentralized Workshop of the World."*
+
+### Social & Content Taglines
+- **Brand Awareness:** *"MADE DIFFERENTLY."*
+- **Product Spotlight:** *"JUST MADE."*
+- **Custom Made Promotion:** *"CAN'T FIND IT? GET IT MADE."*
+- **Education / Onboarding:** *"WHAT IS AN STL FILE?"*
+- **Creator Recruitment:** *"MEET THE MAKER"*
+- **Community:** *"MAKERS HELPING MAKERS"*
+- **Marketplace Campaign:** *"YOU IMAGINE. WE CONNECT. THEY MAKE."*
 
 ---
 
@@ -40,6 +49,25 @@
 - Use **"Get It Made"** (not just "order manufacturing").
 - Use **"Verified Blueprints"** (not simply "file downloads").
 - Use **"Maker Launch"** for batch crowdfunding initiatives.
+- Use **"Custom Made"** (not "custom order" or "bespoke request").
+- Use **"Digital Products"** for STL files, 3D models, and CAD assets.
+- Use **"Physical Products"** for tangible goods and handcrafted items.
+
+---
+
+## Packaging & Merch Messaging
+
+### Packaging Sticker Badge
+> **MADE BY A BUDE CREATOR**
+
+This badge is applied to all physical products shipped through the BUDE MADE platform, affirming the independent maker origin of each item.
+
+### Poster Headlines
+> **YOU IMAGINE. WE CONNECT. THEY MAKE.**  
+> *Find it. Download it. Get it made.*
+
+### Merchandise Tagline
+> **BUDE MADE** — displayed prominently on branded t-shirts, water bottles, and community gear.
 
 ---
 

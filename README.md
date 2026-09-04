@@ -1,4 +1,4 @@
-﻿# BUDE MADE Brand System
+# BUDE MADE Brand System
 
 Official brand identity repository and asset management system for **BUDE MADE**.
 
@@ -7,6 +7,16 @@ Official brand identity repository and asset management system for **BUDE MADE**
 
 **Brand Relationship:**  
 BUDE MADE — A Bude Global project.
+
+---
+
+## 🎨 Brand Concept
+
+![Brand Identity — Logo system, variants, and symbol meaning](brand/overview/brand-system-concept.png)
+
+![Full Brand System — Colors, typography, icons, social, website, mobile, print, marketing](brand/overview/brand-identity-concept.png)
+
+![3D Hero Mark — The sculptural maker symbol](brand/overview/brand-logo-concept.png)
 
 ---
 
@@ -28,15 +38,30 @@ BUDE MADE bridges ideas to physical reality across 9 core pillars:
 
 ---
 
+## 🎭 Symbol Meaning
+
+The BUDE MADE maker mark embodies four foundational pillars:
+
+- ⌛ **Inspired by Women** — The elegant hourglass flow and soft contours celebrate feminine strength, beauty, and inspiration.
+- ❤️ **Creation with Purpose** — The embracing curves represent creators and ideas coming together to make something meaningful.
+- 💡 **Ideas Become Real** — The central dip symbolizes the space where imagination transforms into real products.
+- 🤝 **Made for Every Maker** — A marketplace that connects makers, creations, and customers with trust and quality.
+
+---
+
 ## 🎨 Brand Identity Overview
 
 The BUDE MADE identity is built around a distinctive sculptural symbol combining engineering precision with modern artisan energy:
 
-- **Deep Midnight Navy** (`#0B1120` / `#0F172A`) — Depth, foundation, and reliability
-- **Cobalt Blue** (`#1D4ED8` / `#2563EB`) — Structural strength and trust
-- **Electric Blue** (`#3B82F6` / `#0066FF`) — Dynamic energy and innovation
-- **Cyan Accents** (`#06B6D4` / `#00F0FF`) — Precision, digital edge, and connectivity
-- **Light Slate / Crisp White** (`#F8FAFC` / `#FFFFFF`) — Readability and modern minimalism
+- **Midnight Navy** (`#061D2E`) — Depth, foundation, and reliability
+- **Cobalt Blue** (`#1F4FE6`) — Structural strength and trust
+- **Electric Blue** (`#008DF1`) — Dynamic energy and innovation
+- **Cyan Accent** (`#00C9C8`) — Precision, digital edge, and connectivity
+- **White** (`#FFFFFF`) — Readability and modern minimalism
+- **Soft Background** (`#F7F9FC`) — Light mode surfaces and containers
+- **Primary Font:** **Poppins** (Bold, SemiBold, Medium, Regular) — Headlines, brand display, navigation
+- **Secondary Font:** **Inter** (Regular, Medium, SemiBold) — Body text, UI controls, metadata
+- **Monospace Font:** **JetBrains Mono** — Technical data, CAD specs, code
 - **Premium 3D Treatment** — Sculptural volumetric depth for flagship branding
 - **Flat & Monochrome Compatibility** — High-contrast clarity across stamps, print, and UI
 
@@ -75,7 +100,7 @@ bude-made-brand/
 │   ├── banners/                        # Site-wide alert ribbons, sale headers
 │   ├── product-cards/                  # Digital vs physical card mockups
 │   ├── maker-cards/                    # Creator badges and profile cards
-│   ├── digital-products/               # STL / CAD file preview covers
+│   ├── digital-products/              # STL / CAD file preview covers
 │   ├── custom-made/                    # RFQ & request flow graphics
 │   └── maker-launch/                   # Crowdfund & launchpad badges
 │
@@ -89,7 +114,8 @@ bude-made-brand/
 │   ├── launch-campaign/                # "Find it. Download it. Get it made." assets
 │   ├── creator-campaign/               # "Made by You, Powered by BUDE" maker drive
 │   ├── customer-campaign/              # Promotional buyer collateral
-│   └── digital-products/               # Digital asset promotion bundles
+│   ├── digital-products/               # Digital asset promotion bundles
+│   └── merchandise/                    # Branded t-shirts, water bottles, merch
 │
 ├── print/                              # Physical & Print Collateral
 │   ├── business-card/                  # Standard & NFC maker business cards
@@ -160,6 +186,7 @@ To protect the integrity of the BUDE MADE mark, always adhere to these rules:
 4. **Respect clear space:** Maintain a minimum clear space equal to the height of the symbol around all lockups.
 5. **No screenshots:** Never recreate or crop brand marks from raster screenshots or low-res previews.
 6. **Parent brand balance:** BUDE MADE is an independent product identity under Bude Global. Do not allow the Bude Global parent mark to visually overwhelm the BUDE MADE symbol.
+7. **Use Poppins:** Always use Poppins for headlines and brand display text; Inter for body copy. Never substitute with unauthorized fonts.
 
 ---
 
