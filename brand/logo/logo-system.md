@@ -30,43 +30,57 @@ A sculptural, volumetric form inspired by two embracing curves that flow upward 
 ### 1. 3D Hero Mark
 - **Description:** The full volumetric, sculptural symbol with depth, lighting, reflections, and gradient shading across Midnight Navy → Cobalt Blue → Electric Blue → Cyan.
 - **Use:** Hero sections, splash screens, presentation covers, premium print collateral, brand launch materials.
-- **File Prefix:** `bude-made-3d-hero`
+- **File:** `3d/bude-made-3d-hero.jpg`
 - **Backgrounds:** Dark only (Midnight Navy `#061D2E` or Deep Space `#020617`).
+
+![3D Hero Mark](3d/bude-made-3d-hero.jpg)
 
 ### 2. Flat Vector (Single Colour)
 - **Description:** A solid single-color silhouette of the symbol, rendered as a clean vector without gradients or 3D effects. Default color: Midnight Navy (`#061D2E`).
 - **Use:** UI icons at small sizes, watermarks, embossed/debossed print, stamps, favicons in monochrome contexts.
-- **File Prefix:** `bude-made-flat`
+- **File:** `flat/bude-made-flat.jpg`
 - **Backgrounds:** Light backgrounds (White `#FFFFFF` or Soft Background `#F7F9FC`).
+
+![Flat Vector](flat/bude-made-flat.jpg)
 
 ### 3. Logo Lockup (Full Brand Mark)
 - **Description:** The 3D hero symbol + stacked "BUDE MADE" wordmark + tagline + endorsement line, composed as one unified lockup.
 - **Use:** Homepage headers, official documents, investor decks, partnerships, press kits.
-- **File Prefix:** `bude-made-lockup`
+- **File:** `master/bude-made-master.jpg` / `stacked/bude-made-stacked.jpg`
 - **Backgrounds:** Dark preferred; light with navy wordmark also acceptable.
+
+![Master Logo Lockup](master/bude-made-master.jpg)
 
 ### 4. App Icon / Favicon
 - **Description:** The 3D symbol centered within a rounded-square container with a gradient background (Electric Blue → Midnight Navy, top to bottom). Optimized for small-size rendering with simplified detail.
 - **Use:** iOS app icon, Android adaptive icon, PWA icon, browser favicon, notification badges.
-- **File Prefix:** `bude-made-app-icon`
+- **File:** `app-icon/bude-made-app-icon.jpg` / `favicon/bude-made-favicon.jpg`
 - **Sizes:** Master at 1024×1024px; exported to 512, 256, 192, 180, 128, 96, 64, 48, 32, 16px.
-- **Shape:** Rounded square with platform-specific corner radius (iOS: continuous corners; Android: adaptive mask).
+- **Shape:** Rounded square with platform-specific corner radius.
+
+![App Icon](app-icon/bude-made-app-icon.jpg)
 
 ### 5. Monochrome Version
 - **Description:** A white single-color logo lockup (symbol + wordmark + tagline + endorsement) designed for dark, busy, or photographic backgrounds.
 - **Use:** Overlays on photography, dark merchandise, embroidery, single-color print, watermarks.
-- **File Prefix:** `bude-made-mono`
+- **File:** `monochrome/bude-made-white.jpg`
 - **Color:** `#FFFFFF` (White) only. For light backgrounds, use `#061D2E` (Midnight Navy) monochrome.
+
+![Monochrome White](monochrome/bude-made-white.jpg)
 
 ### 6. Symbol Only
 - **Description:** The sculptural mark used without any accompanying typography. Available in 3D, flat, and monochrome treatments.
 - **Use:** Social media profile pictures, loading spinners, pattern fills, branded hardware engravings.
-- **File Prefix:** `bude-made-symbol`
+- **File:** `symbol-only/bude-made-symbol-3d.jpg`
 
-### 7. Reversed (Logo on Dark)
-- **Description:** The full logo lockup optimized for dark background placement. The 3D symbol sits on the left, with the stacked wordmark, tagline, and endorsement to the right in white.
-- **Use:** Dark mode interfaces, presentation slides, video lower thirds, banner ads on dark backgrounds.
-- **File Prefix:** `bude-made-reversed`
+![Symbol Only](symbol-only/bude-made-symbol-3d.jpg)
+
+### 7. Horizontal / Inline
+- **Description:** The horizontal brand lockup with the maker symbol on the left and typography + tagline horizontally aligned on the right.
+- **Use:** Website headers, email signatures, letterheads, horizontal banner displays.
+- **File:** `horizontal/bude-made-horizontal.jpg`
+
+![Horizontal Lockup](horizontal/bude-made-horizontal.jpg)
 
 ---
 
