@@ -15,7 +15,7 @@ CMYK, vector, and 300+ DPI commercial print production files. All concepts sourc
 85 × 55 mm standard & NFC chip embedded maker cards.
 - **Front:** BUDE MADE logo lockup, maker name, title/role
 - **Back:** Contact details, QR code, social links
-- **Style:** Midnight Navy background with white text and Electric Blue accents
+- **Style:** Royal Blue background with white text and Electric Blue accents
 - **Stock:** 350gsm premium matte or soft-touch laminate
 
 ### `stickers/`
@@ -23,12 +23,12 @@ Die-cut vinyl stickers (matte UV coated, waterproof).
 - **Packaging Sticker:** Circular or badge-shaped, featuring:
   - "MADE BY A BUDE CREATOR" headline
   - 3D Hero Symbol as central motif
-  - Midnight Navy background with gradient accents
+  - Royal Blue background with gradient accents
 - **Community Stickers:** Die-cut symbol shapes for laptops, toolboxes, and maker spaces
 
 ### `packaging/`
 Custom branded kraft shipping boxes, gummed water-activated tape, packing tissue.
-- **Box Design:** Kraft exterior with Midnight Navy BUDE MADE stamp
+- **Box Design:** Kraft exterior with Royal Blue BUDE MADE stamp
 - **Tape:** Custom printed with repeating "BUDE MADE" pattern
 - **Tissue Paper:** Subtle tonal pattern of the brand symbol
 

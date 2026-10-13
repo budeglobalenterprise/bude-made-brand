@@ -31,13 +31,13 @@ Design specification for the official BUDE MADE packaging sticker / creator badg
 ```
 
 ### Design Specs
-- **Background:** Midnight Navy `#061D2E`
+- **Background:** Royal Blue `#4169E1`
 - **Symbol:** 3D Hero Mark, centered, with gradient glow effect
 - **Headline:**
   - "MADE BY A" — Poppins SemiBold, White `#FFFFFF`
   - "BUDE CREATOR" — Poppins Bold, Electric Blue `#008DF1`
 - **Border:** 2px inner stroke, Cobalt Blue `#1F4FE6` at 50% opacity
-- **Glow Effect:** Subtle radial gradient behind the symbol (Cyan `#00C9C8` → transparent)
+- **Glow Effect:** Subtle radial gradient behind the symbol (Light Cream `#FFF8E7` → transparent)
 
 ---
 
@@ -53,7 +53,7 @@ This sticker is applied to:
 
 ## 🖨️ Print Production Notes
 
-- **CMYK Midnight Navy:** C:87 M:37 Y:0 K:82
+- **CMYK Royal Blue:** C:71 M:53 Y:0 K:12
 - **CMYK Electric Blue:** C:100 M:41 Y:0 K:5
 - **Minimum Order:** 250 units (standard), 100 units (die-cut)
 - **Die Line:** Provided as separate layer in source files

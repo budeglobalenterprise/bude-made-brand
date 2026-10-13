@@ -13,7 +13,7 @@ A1, A2, and A3 high-resolution printable posters for universities, maker spaces,
 > **YOU IMAGINE. WE CONNECT. THEY MAKE.**  
 > *Find it. Download it. Get it made.*
 
-- **Style:** Bold typography-forward design on Midnight Navy background
+- **Style:** Bold typography-forward design on Royal Blue background
 - **Flow:** Source → Connect → Create → Deliver (4-step visual flow with icons)
 - **Branding:** BUDE MADE lockup at bottom with tagline
 
@@ -24,7 +24,7 @@ Master launch assets: "Find it. Download it. Get it made."
 - Navigation: `Physical | Digital | Custom Made | Maker Launch | Makers`
 - Hero: "Find it. Download it. Get it made." with 3D Hero Mark
 - CTA: `Explore Now` button
-- Background: Midnight Navy with subtle pattern
+- Background: Royal Blue with subtle pattern
 
 ### `creator-campaign/`
 Creator acquisition: "Made by You, Powered by BUDE."
@@ -39,6 +39,6 @@ Promotions for premium 3D models, CAD libraries, and blueprint bundles.
 
 ### `merchandise/`
 Official BUDE MADE branded merchandise for team, community, and events.
-- **T-Shirt:** Midnight Navy tee with white BUDE MADE logo on chest
+- **T-Shirt:** Royal Blue tee with white BUDE MADE logo on chest
 - **Water Bottle:** Dark stainless steel with embossed/printed BUDE MADE lockup
 - See [merchandise-spec.md](merchandise/merchandise-spec.md) for details.

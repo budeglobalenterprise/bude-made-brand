@@ -28,15 +28,15 @@ A sculptural, volumetric form inspired by two embracing curves that flow upward 
 ## 📋 Logo Variants
 
 ### 1. 3D Hero Mark
-- **Description:** The full volumetric, sculptural symbol with depth, lighting, reflections, and gradient shading across Midnight Navy → Cobalt Blue → Electric Blue → Cyan.
+- **Description:** The full volumetric, sculptural symbol with depth, lighting, reflections, and gradient shading across deep blue → Cobalt Blue → Electric Blue, with light-blue highlights.
 - **Use:** Hero sections, splash screens, presentation covers, premium print collateral, brand launch materials.
 - **File:** `3d/bude-made-3d-hero.jpg`
-- **Backgrounds:** Dark only (Midnight Navy `#061D2E` or Deep Space `#020617`).
+- **Backgrounds:** Dark only (Royal Blue `#4169E1` or Deep Space `#020617`).
 
 ![3D Hero Mark](3d/bude-made-3d-hero.jpg)
 
 ### 2. Flat Vector (Single Colour)
-- **Description:** A solid single-color silhouette of the symbol, rendered as a clean vector without gradients or 3D effects. Default color: Midnight Navy (`#061D2E`).
+- **Description:** A solid single-color silhouette of the symbol, rendered as a clean vector without gradients or 3D effects. Default color: Royal Blue (`#4169E1`).
 - **Use:** UI icons at small sizes, watermarks, embossed/debossed print, stamps, favicons in monochrome contexts.
 - **File:** `flat/bude-made-flat.jpg`
 - **Backgrounds:** Light backgrounds (White `#FFFFFF` or Soft Background `#F7F9FC`).
@@ -52,7 +52,7 @@ A sculptural, volumetric form inspired by two embracing curves that flow upward 
 ![Master Logo Lockup](master/bude-made-master.jpg)
 
 ### 4. App Icon / Favicon
-- **Description:** The 3D symbol centered within a rounded-square container with a gradient background (Electric Blue → Midnight Navy, top to bottom). Optimized for small-size rendering with simplified detail.
+- **Description:** The 3D symbol centered within a rounded-square container with a gradient background (Electric Blue → Royal Blue, top to bottom). Optimized for small-size rendering with simplified detail.
 - **Use:** iOS app icon, Android adaptive icon, PWA icon, browser favicon, notification badges.
 - **File:** `app-icon/bude-made-app-icon.jpg` / `favicon/bude-made-favicon.jpg`
 - **Sizes:** Master at 1024×1024px; exported to 512, 256, 192, 180, 128, 96, 64, 48, 32, 16px.
@@ -64,7 +64,7 @@ A sculptural, volumetric form inspired by two embracing curves that flow upward 
 - **Description:** A white single-color logo lockup (symbol + wordmark + tagline + endorsement) designed for dark, busy, or photographic backgrounds.
 - **Use:** Overlays on photography, dark merchandise, embroidery, single-color print, watermarks.
 - **File:** `monochrome/bude-made-white.jpg`
-- **Color:** `#FFFFFF` (White) only. For light backgrounds, use `#061D2E` (Midnight Navy) monochrome.
+- **Color:** `#FFFFFF` (White) only. For light backgrounds, use `#4169E1` (Royal Blue) monochrome.
 
 ![Monochrome White](monochrome/bude-made-white.jpg)
 

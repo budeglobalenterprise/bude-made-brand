@@ -6,7 +6,7 @@ Full mobile app wireframe and interaction specification, sourced from the offici
 
 ## 📱 App Overview
 
-The BUDE MADE mobile app is a native marketplace experience optimized for makers, buyers, and fabricators. The design uses a dark-mode-first approach with the Midnight Navy (`#061D2E`) foundation.
+The BUDE MADE mobile app is a native marketplace experience optimized for makers, buyers, and fabricators. The design uses a dark-mode-first approach with the Royal Blue (`#4169E1`) foundation.
 
 ---
 
@@ -46,7 +46,7 @@ The BUDE MADE mobile app is a native marketplace experience optimized for makers
   - Background: `rgba(30, 41, 59, 0.6)` (glassmorphism)
   - Product image: Full-width, 16px top radius
   - Product name: Poppins Medium, 14pt, White
-  - Price: Poppins SemiBold, 16pt, Cyan `#00C9C8`
+  - Price: Poppins SemiBold, 16pt, Light Cream `#FFF8E7`
   - Heart icon: Top-right overlay, 24px
 
 ### Maker Launch Section
@@ -70,7 +70,7 @@ The BUDE MADE mobile app is a native marketplace experience optimized for makers
 | 5 | 👤 | Profile | White (inactive) → Electric Blue |
 
 - **Tab Bar Height:** 64px + safe area
-- **Background:** Midnight Navy `#061D2E` with top border `rgba(255, 255, 255, 0.08)`
+- **Background:** Royal Blue `#4169E1` with top border `rgba(255, 255, 255, 0.08)`
 - **Label Font:** Inter Medium, 10pt
 - **Active Indicator:** Filled icon variant + Electric Blue color
 
@@ -81,7 +81,7 @@ The BUDE MADE mobile app is a native marketplace experience optimized for makers
 ### iOS
 - **Master Size:** 1024×1024px
 - **Shape:** Continuous corners (iOS standard)
-- **Design:** 3D Hero Symbol centered on gradient background (Electric Blue → Midnight Navy)
+- **Design:** 3D Hero Symbol centered on gradient background (Electric Blue → Royal Blue)
 - **Export Sizes:** 1024, 512, 256, 180, 167, 152, 120, 87, 80, 76, 60, 58, 40, 29, 20px
 
 ### Android
@@ -91,7 +91,7 @@ The BUDE MADE mobile app is a native marketplace experience optimized for makers
 
 ### PWA
 - **Sizes:** 512, 384, 256, 192, 128, 96, 72, 48px
-- **Background Color:** `#061D2E`
+- **Background Color:** `#4169E1`
 - **Theme Color:** `#008DF1`
 
 ---
@@ -99,15 +99,15 @@ The BUDE MADE mobile app is a native marketplace experience optimized for makers
 ## 🚀 Splash Screen
 
 ### Dark Theme (Default)
-- **Background:** Midnight Navy `#061D2E`
+- **Background:** Royal Blue `#4169E1`
 - **Content:** 3D Hero Symbol centered, ~200px, with subtle glow
 - **Wordmark:** "BUDE MADE" below symbol, Poppins Bold, 24pt, White
 - **Tagline:** "Find it. Download it. Get it made." — Poppins Medium, 12pt, `#64748B`
 
 ### Light Theme
 - **Background:** Soft Background `#F7F9FC`
-- **Content:** Flat Vector symbol, Midnight Navy
-- **Wordmark:** Midnight Navy text
+- **Content:** Flat Vector symbol, Royal Blue
+- **Wordmark:** Ink text
 
 ---
 

@@ -53,10 +53,10 @@ The BUDE MADE maker mark embodies four foundational pillars:
 
 The BUDE MADE identity is built around a distinctive sculptural symbol combining engineering precision with modern artisan energy:
 
-- **Midnight Navy** (`#061D2E`) — Depth, foundation, and reliability
+- **Royal Blue** (`#4169E1`) — Confidence, foundation, and reliability
 - **Cobalt Blue** (`#1F4FE6`) — Structural strength and trust
 - **Electric Blue** (`#008DF1`) — Dynamic energy and innovation
-- **Cyan Accent** (`#00C9C8`) — Precision, digital edge, and connectivity
+- **Light Cream** (`#FFF8E7`) — Warmth, craft, and approachability
 - **White** (`#FFFFFF`) — Readability and modern minimalism
 - **Soft Background** (`#F7F9FC`) — Light mode surfaces and containers
 - **Primary Font:** **Poppins** (Bold, SemiBold, Medium, Regular) — Headlines, brand display, navigation

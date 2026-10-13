@@ -23,13 +23,13 @@ The BUDE MADE social system includes **8 standardized template categories**, eac
 ### 1. Brand Post
 - **Purpose:** Brand awareness and identity reinforcement
 - **Headline Example:** *"MADE DIFFERENTLY."*
-- **Layout:** Full-bleed Midnight Navy background with centered 3D hero mark and bold Poppins headline
+- **Layout:** Full-bleed Royal Blue background with centered 3D hero mark and bold Poppins headline
 - **Format:** 1080×1080
 
 ### 2. Product Post
 - **Purpose:** Showcase physical products available on the marketplace
 - **Content:** Product photo, maker name, platform badge ("Available on BUDE MADE")
-- **Layout:** Product image with Midnight Navy overlay bar at bottom containing product details
+- **Layout:** Product image with Royal Blue overlay bar at bottom containing product details
 - **Format:** 1080×1080 / 1080×1350
 
 ### 3. Digital Post
@@ -78,8 +78,8 @@ The BUDE MADE social system includes **8 standardized template categories**, eac
 ## 🎨 Design System for Social
 
 ### Colors
-- **Background:** Midnight Navy `#061D2E` (primary) or Soft Background `#F7F9FC` (light variant)
-- **Text:** White `#FFFFFF` on dark; Midnight Navy on light
+- **Background:** Royal Blue `#4169E1` (primary) or Soft Background `#F7F9FC` (light variant)
+- **Text:** White `#FFFFFF` on dark; Ink on light
 - **Accents:** Electric Blue `#008DF1` for CTAs and highlights
 
 ### Typography

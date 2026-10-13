@@ -32,7 +32,7 @@ Design specification for the official BUDE MADE campaign poster, sourced from th
 │                                  │
 │   YOU IMAGINE.                   │ ← Poppins Bold, White
 │   WE CONNECT.                   │ ← Poppins Bold, Electric Blue
-│   THEY MAKE.                    │ ← Poppins Bold, Cyan
+│   THEY MAKE.                    │ ← Poppins Bold, Light Cream
 │                                  │
 │   Find it. Download it.         │ ← Poppins Medium, smaller
 │   Get it made.                  │
@@ -50,11 +50,11 @@ Design specification for the official BUDE MADE campaign poster, sourced from th
 ```
 
 ### Design Specs
-- **Background:** Midnight Navy `#061D2E`, solid
+- **Background:** Royal Blue `#4169E1`, solid
 - **Headline Typography:**
   - "YOU IMAGINE." — Poppins Bold, White `#FFFFFF`
   - "WE CONNECT." — Poppins Bold, Electric Blue `#008DF1`
-  - "THEY MAKE." — Poppins Bold, Cyan `#00C9C8`
+  - "THEY MAKE." — Poppins Bold, Light Cream `#FFF8E7`
   - Size: ~120pt (A1), proportionally scaled for other sizes
 - **Sub-tagline:** Poppins Medium, 24pt (A1), `#64748B`
 - **Process Flow:** 4 icons in a horizontal row representing the maker journey:

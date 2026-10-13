@@ -33,7 +33,7 @@ Design specification for official BUDE MADE branded merchandise, sourced from th
 ### T-Shirt Specs
 | Property | Value |
 | :--- | :--- |
-| **Color** | Midnight Navy (closest: Pantone 289 C) |
+| **Color** | Royal Blue (closest: Pantone 2726 C) |
 | **Material** | 100% combed cotton, 180gsm |
 | **Front Print** | Left chest — BUDE MADE wordmark + symbol, ~60mm wide |
 | **Back Print** | Center — 3D Hero Mark + wordmark, ~200mm wide |
@@ -62,7 +62,7 @@ Design specification for official BUDE MADE branded merchandise, sourced from th
 ### Water Bottle Specs
 | Property | Value |
 | :--- | :--- |
-| **Color** | Matte Midnight Navy or gunmetal dark |
+| **Color** | Matte Royal Blue |
 | **Material** | Double-wall stainless steel, vacuum insulated |
 | **Capacity** | 500ml / 750ml |
 | **Print** | Laser-etched logo + wordmark (premium) or vinyl wrap |
@@ -74,17 +74,17 @@ Design specification for official BUDE MADE branded merchandise, sourced from th
 ## 🧢 Future Merchandise Concepts
 
 The following items are planned for future design:
-- **Snapback Cap:** Midnight Navy with embroidered white symbol
+- **Snapback Cap:** Royal Blue with embroidered white symbol
 - **Tote Bag:** Canvas tote with full lockup screen print
 - **Sticker Sheet:** Assorted die-cut stickers for community distribution
-- **Maker Apron:** Midnight Navy canvas apron with embroidered BUDE MADE badge
+- **Maker Apron:** Royal Blue canvas apron with embroidered BUDE MADE badge
 - **USB-C Charging Cable:** Custom branded with BUDE MADE sleeve
 
 ---
 
 ## 🎨 Brand Application Rules for Merchandise
 
-1. **Background Color:** Always use Midnight Navy or equivalent dark neutral
+1. **Background Color:** Always use Royal Blue
 2. **Logo Color:** White only on dark merchandise
 3. **Minimum Logo Size:** 40mm width for any printed/embroidered application
 4. **Clear Space:** Maintain 1× clear space (height of "B") around the mark

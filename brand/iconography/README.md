@@ -8,7 +8,7 @@ The BUDE MADE icon system provides a cohesive visual language for the marketplac
 
 - **Grid System:** 24px × 24px base grid with a 2px stroke width.
 - **Corner Radius:** 2px rounded corners on exterior edges to mirror precision tooling.
-- **Style:** Rounded outlined icons with consistent stroke weight. Dual-tone (Midnight Navy `#061D2E` + Electric Blue `#008DF1` accent) or flat monochrome.
+- **Style:** Rounded outlined icons with consistent stroke weight. Dual-tone (Royal Blue `#4169E1` + Electric Blue `#008DF1` accent) or flat monochrome.
 - **Fill:** Icons use outlined strokes by default; filled variants available for active/selected states.
 
 ---
@@ -65,7 +65,7 @@ Beyond the core 8, additional icon sets cover:
 | State | Stroke Color | Fill |
 | :--- | :--- | :--- |
 | Default (dark mode) | `#FFFFFF` White | None |
-| Default (light mode) | `#061D2E` Midnight Navy | None |
+| Default (light mode) | `#111827` Ink | None |
 | Active / Selected | `#008DF1` Electric Blue | `rgba(0, 141, 241, 0.1)` |
 | Hover | `#1F4FE6` Cobalt Blue | None |
 | Disabled | `#647488` Neutral | None |

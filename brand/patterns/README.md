@@ -2,7 +2,7 @@
 
 ## 1. Isometric Precision Grid
 - **Type:** Vector SVG geometric dot & isometric line mesh.
-- **Opacity:** 4% to 8% overlay on Midnight Navy (`#061D2E`).
+- **Opacity:** 4% to 8% overlay on Royal Blue (`#4169E1`).
 - **Use:** Hero backgrounds, website headers, packaging interiors.
 
 ## 2. Topographic Toolpaths

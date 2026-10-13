@@ -24,7 +24,7 @@ Detailed specifications for each of the 8 social media post templates. These tem
 ```
 
 ### Specs
-- **Background:** Midnight Navy `#061D2E` solid
+- **Background:** Royal Blue `#4169E1` solid
 - **Symbol:** 3D Hero Mark, centered, ~400px height
 - **Headline:** Poppins Bold, 72pt, `#FFFFFF`, ALL CAPS
 - **Logo:** Small lockup at bottom center, 120px width
@@ -54,7 +54,7 @@ Detailed specifications for each of the 8 social media post templates. These tem
 
 ### Specs
 - **Photo Area:** ~70% of height
-- **Info Bar:** Midnight Navy `#061D2E` with `#FFFFFF` text
+- **Info Bar:** Royal Blue `#4169E1` with `#FFFFFF` text
 - **File Badges:** Rounded pill shapes, Electric Blue `#008DF1` background
 
 ---
@@ -81,9 +81,9 @@ Detailed specifications for each of the 8 social media post templates. These tem
 ```
 
 ### Specs
-- **Background:** Gradient from Midnight Navy to Cobalt Blue
+- **Background:** Gradient from Royal Blue to Cobalt Blue
 - **3D Preview:** Rendered model centered, ~350px
-- **Price:** Poppins SemiBold, Cyan `#00C9C8`
+- **Price:** Poppins SemiBold, Light Cream `#FFF8E7`
 
 ---
 
@@ -112,7 +112,7 @@ Detailed specifications for each of the 8 social media post templates. These tem
 
 ### Specs
 - **Header Bar:** Electric Blue `#008DF1` background, white text
-- **Body:** Midnight Navy `#061D2E` background
+- **Body:** Royal Blue `#4169E1` background
 - **Maker Name:** Poppins Bold, 32pt, `#FFFFFF`
 
 ---
@@ -140,7 +140,7 @@ Detailed specifications for each of the 8 social media post templates. These tem
 ```
 
 ### Specs
-- **Background:** Midnight Navy `#061D2E`
+- **Background:** Royal Blue `#4169E1`
 - **CTA Button:** Bude Flow gradient, rounded corners, Poppins SemiBold
 
 ---
@@ -170,7 +170,7 @@ Detailed specifications for each of the 8 social media post templates. These tem
 
 ### Specs
 - **Badge:** Electric Blue background, Poppins SemiBold
-- **Interest Count:** Inter Regular, Cyan `#00C9C8`
+- **Interest Count:** Inter Regular, Light Cream `#FFF8E7`
 
 ---
 
@@ -195,7 +195,7 @@ Detailed specifications for each of the 8 social media post templates. These tem
 ```
 
 ### Specs
-- **Background:** Midnight Navy `#061D2E` with subtle pattern overlay
+- **Background:** Royal Blue `#4169E1` with subtle pattern overlay
 - **Educational Style:** Clear, clean, approachable
 
 ---
@@ -221,8 +221,8 @@ Detailed specifications for each of the 8 social media post templates. These tem
 ```
 
 ### Specs
-- **Background:** Midnight Navy `#061D2E`
-- **Feature Title:** Poppins Bold, Cyan `#00C9C8`
+- **Background:** Royal Blue `#4169E1`
+- **Feature Title:** Poppins Bold, Light Cream `#FFF8E7`
 - **CTA Arrow:** Electric Blue `#008DF1`
 
 ---

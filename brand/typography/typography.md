@@ -46,12 +46,12 @@ The **BUDE MADE** wordmark uses **Poppins Bold** with custom letter-spacing:
 - **Letter Spacing:** `0.15em` (expanded for visual weight and authority)
 - **Case:** ALL CAPS
 - **Color (on dark):** `#FFFFFF`
-- **Color (on light):** `#061D2E` (Midnight Navy)
+- **Color (on light):** `#111827` (Ink)
 
 The tagline *"Find it. Download it. Get it made."* uses:
 - **Font:** Poppins Medium
 - **Size:** Relative to wordmark height (~30% of wordmark font-size)
-- **"Download it."** rendered in **Cobalt Blue** (`#1F4FE6`) for emphasis; all other words in Midnight Navy or White depending on background.
+- **"Download it."** rendered in **Cobalt Blue** (`#1F4FE6`) for emphasis; all other words in Ink or White depending on background.
 - **"Get it made."** rendered in **Electric Blue** (`#008DF1`) for emphasis.
 
 ---

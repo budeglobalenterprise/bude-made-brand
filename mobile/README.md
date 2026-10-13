@@ -96,7 +96,7 @@ Physical    Digital     Custom      Launch
 --mobile-padding: 16px;
 
 /* Colors (dark theme default) */
---mobile-bg: #061D2E;
+--mobile-bg: #4169E1;
 --mobile-surface: rgba(30, 41, 59, 0.6);
 --mobile-text-primary: #FFFFFF;
 --mobile-text-secondary: #64748B;

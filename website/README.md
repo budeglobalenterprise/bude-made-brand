@@ -23,7 +23,7 @@ Assets and design specifications for the BUDE MADE marketplace frontend. All con
   - "Get it made." in Electric Blue (`#008DF1`)
 - **Subtext:** *"Discover products and digital designs from independent creators, or tell makers what you need."* — Inter Regular, 18pt
 - **CTAs:** Two buttons side by side:
-  - `Explore` — Outlined, Midnight Navy border
+  - `Explore` — Outlined, Royal Blue border
   - `Get Something Made` — Filled, Bude Flow gradient
 - **Background:** White / Soft Background with 3D Hero Mark floating on the right
 

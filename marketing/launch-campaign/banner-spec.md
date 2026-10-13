@@ -36,7 +36,7 @@ Design specification for the official BUDE MADE promotional banner, sourced from
 ```
 
 ### Design Specs
-- **Background:** Midnight Navy `#061D2E` with subtle topographic pattern at 4% opacity
+- **Background:** Royal Blue `#4169E1` with subtle topographic pattern at 4% opacity
 - **Navigation Labels:** Poppins Medium, 14pt, White, horizontal row
 - **Headline:**
   - "Find it." — Poppins Bold, 48pt, White

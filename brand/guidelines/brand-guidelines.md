@@ -16,7 +16,7 @@ The brand system includes 7 official variants (see [logo-system.md](../logo/logo
 
 | # | Variant | Primary Background |
 | :--- | :--- | :--- |
-| 1 | 3D Hero Mark | Dark (Midnight Navy `#061D2E`) |
+| 1 | 3D Hero Mark | Dark (Royal Blue `#4169E1`) |
 | 2 | Flat Vector (Single Colour) | Light (White `#FFFFFF` / Soft BG `#F7F9FC`) |
 | 3 | Logo Lockup (Full Brand Mark) | Dark preferred; light acceptable |
 | 4 | App Icon / Favicon | Gradient container (self-contained) |
@@ -62,9 +62,9 @@ To guarantee crisp rendering across all screen densities and print techniques:
 ## 5. Background Placements
 
 1. **Dark Backgrounds (Recommended Primary):**
-   - Use the **3D Hero Mark** or **Monochrome White lockup** against Midnight Navy (`#061D2E`) or Deep Space (`#020617`).
+   - Use the **3D Hero Mark** or **Monochrome White lockup** against Royal Blue (`#4169E1`) or Deep Space (`#020617`).
 2. **Light Backgrounds:**
-   - Use the **Flat Vector** or **Monochrome Midnight Navy** lockup against pure White (`#FFFFFF`) or Soft Background (`#F7F9FC`).
+   - Use the **Flat Vector** or **Monochrome Royal Blue** lockup against pure White (`#FFFFFF`) or Soft Background (`#F7F9FC`).
 3. **Gradient Backgrounds:**
    - Use the **App Icon** variant which includes its own gradient container.
 4. **Imagery & Photography:**
@@ -76,10 +76,11 @@ To guarantee crisp rendering across all screen densities and print techniques:
 
 | Color | HEX | Role |
 | :--- | :--- | :--- |
-| Midnight Navy | `#061D2E` | Primary dark background |
+| Royal Blue | `#4169E1` | Primary dark background (always with white text) |
 | Cobalt Blue | `#1F4FE6` | Brand anchor, badges |
 | Electric Blue | `#008DF1` | Interactive elements, links |
-| Cyan Accent | `#00C9C8` | Highlights, glow effects |
+| Light Cream | `#FFF8E7` | Highlights, glow effects |
+| Ink | `#111827` | Text and icons on light backgrounds |
 | Soft Background | `#F7F9FC` | Light mode background |
 | White | `#FFFFFF` | Text on dark, light surfaces |
 

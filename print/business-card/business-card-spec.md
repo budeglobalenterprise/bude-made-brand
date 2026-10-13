@@ -35,7 +35,7 @@ Design specification for the official BUDE MADE business card, sourced from the 
 ```
 
 ### Front Specs
-- **Background:** Midnight Navy `#061D2E`
+- **Background:** Royal Blue `#4169E1`
 - **Logo:** BUDE MADE lockup (monochrome white), top-left area
 - **Name:** Poppins SemiBold, 10pt, White `#FFFFFF`
 - **Title:** Inter Regular, 8pt, `#64748B`
@@ -60,7 +60,7 @@ Design specification for the official BUDE MADE business card, sourced from the 
 ```
 
 ### Back Specs
-- **Background:** Midnight Navy `#061D2E`
+- **Background:** Royal Blue `#4169E1`
 - **Contact Info:** Inter Regular, 8pt, White
 - **Icons:** 12px, Electric Blue `#008DF1`
 - **QR Code:** 20 × 20 mm, white on dark, links to budemade.in profile
@@ -70,7 +70,7 @@ Design specification for the official BUDE MADE business card, sourced from the 
 
 ## 🖨️ Print Production Notes
 
-- **CMYK Midnight Navy:** C:87 M:37 Y:0 K:82
+- **CMYK Royal Blue:** C:71 M:53 Y:0 K:12
 - **CMYK Electric Blue:** C:100 M:41 Y:0 K:5
 - **Spot UV:** Applied to BUDE MADE logo on front for premium tactile effect
 - **NFC Variant:** Inlay positioned center-back, compatible with iOS/Android tap-to-contact

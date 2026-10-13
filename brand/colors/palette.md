@@ -1,17 +1,19 @@
 # BUDE MADE — Color Palette & System Tokens
 
-The BUDE MADE color architecture balances industrial precision, deep midnight tech foundations, and vibrant electric illumination. All values are sourced from the official brand concept board.
+The BUDE MADE color architecture balances industrial precision, confident royal-blue foundations, warm cream highlights, and vibrant electric illumination.
+
+> **Retired 2026-10-13 (owner decision):** Midnight Navy `#061D2E` and Cyan Accent `#00C9C8` (seen rendered as `#01BEB9`) are no longer brand colours and must not be used anywhere — website, app, print or social. Dark grounds are **Royal Blue** with white text; highlights on them are **Light Cream**; text on light grounds is **Ink**.
 
 ---
 
 ## 🎨 Primary Color Palette
 
-### 1. Midnight Navy (Foundation Dark)
-- **HEX:** `#061D2E`
-- **RGB:** `6, 29, 46`
-- **HSL:** `206°, 77%, 10%`
-- **CMYK:** `87, 37, 0, 82`
-- **Role:** Primary background for dark mode, hero sections, solid identity lockups, and app icon backgrounds.
+### 1. Royal Blue (Foundation)
+- **HEX:** `#4169E1`
+- **RGB:** `65, 105, 225`
+- **HSL:** `225°, 73%, 57%`
+- **CMYK:** `71, 53, 0, 12`
+- **Role:** Background for footers, hero and feature bands, solid identity lockups, and app icon backgrounds. Always paired with white text.
 
 ### 2. Cobalt Blue (Structural Core)
 - **HEX:** `#1F4FE6`
@@ -27,12 +29,19 @@ The BUDE MADE color architecture balances industrial precision, deep midnight te
 - **CMYK:** `100, 41, 0, 5`
 - **Role:** Interactive elements, gradient stops, links, high-impact focal points, and 3D hero mark highlights.
 
-### 4. Cyan Accent (Precision Edge)
-- **HEX:** `#00C9C8`
-- **RGB:** `0, 201, 200`
-- **HSL:** `180°, 100%, 39%`
-- **CMYK:** `100, 0, 1, 21`
-- **Role:** Glow accents, CAD highlights, technical callouts, secondary highlights, and digital edge details.
+### 4. Light Cream (Warm Highlight)
+- **HEX:** `#FFF8E7`
+- **RGB:** `255, 248, 231`
+- **HSL:** `43°, 100%, 95%`
+- **CMYK:** `0, 3, 9, 0`
+- **Role:** Highlights, accent words, prices and secondary text on Royal Blue, and soft glow effects.
+
+### 4a. Ink (Typography)
+- **HEX:** `#111827`
+- **RGB:** `17, 24, 39`
+- **HSL:** `221°, 39%, 11%`
+- **CMYK:** `56, 38, 0, 85`
+- **Role:** Body and display text, icons, and monochrome marks on light backgrounds.
 
 ### 5. White
 - **HEX:** `#FFFFFF`
@@ -80,24 +89,24 @@ These are used for semantic UI feedback across all BUDE MADE touchpoints.
 ## 🌈 Official Brand Gradients
 
 ### 1. Signature Bude Flow (Hero & 3D Accent)
-- **CSS:** `linear-gradient(135deg, #00C9C8 0%, #008DF1 50%, #1F4FE6 100%)`
+- **CSS:** `linear-gradient(135deg, #4169E1 0%, #008DF1 50%, #1F4FE6 100%)`
 - **Use:** Buttons, hero titles, 3D accent rim lights, verification badges.
 
-### 2. Midnight Depth (Surfaces & Cards)
-- **CSS:** `linear-gradient(180deg, rgba(30, 41, 59, 0.7) 0%, rgba(6, 29, 46, 0.95) 100%)`
+### 2. Royal Depth (Surfaces & Cards)
+- **CSS:** `linear-gradient(180deg, rgba(30, 41, 59, 0.7) 0%, rgba(65, 105, 225, 0.95) 100%)`
 - **Use:** Glassmorphism card surfaces, dialog overlays, dropdown containers.
 
 ### 3. App Icon Gradient
-- **CSS:** `linear-gradient(180deg, #008DF1 0%, #061D2E 100%)`
+- **CSS:** `linear-gradient(180deg, #008DF1 0%, #4169E1 100%)`
 - **Use:** App icon background, splash screens, mobile surfaces.
 
 ---
 
 ## ♿ Accessibility & Contrast Standards
 
-- White (`#FFFFFF`) on Midnight Navy (`#061D2E`): **Contrast Ratio 17.2:1 (AAA Pass)**
-- Cyan Accent (`#00C9C8`) on Midnight Navy: **Contrast Ratio 8.1:1 (AAA Pass)**
-- Midnight Navy on Soft Background (`#F7F9FC`): **Contrast Ratio 16.5:1 (AAA Pass)**
+- White (`#FFFFFF`) on Royal Blue (`#4169E1`): **Contrast Ratio 4.9:1 (AA Pass)**
+- Light Cream (`#FFF8E7`) on Royal Blue: **Contrast Ratio 4.6:1 (AA Pass)**
+- Ink (`#111827`) on Soft Background (`#F7F9FC`): **Contrast Ratio 16.8:1 (AAA Pass)**
 - Error Red (`#EF4444`) on White: **Contrast Ratio 3.9:1 (AA Large Text Pass)**
 - Success Green (`#22C15E`) on White: **Contrast Ratio 3.4:1 (AA Large Text Pass)**
 
@@ -108,10 +117,11 @@ These are used for semantic UI feedback across all BUDE MADE touchpoints.
 ```css
 :root {
   /* Primary */
-  --color-midnight-navy: #061D2E;
+  --color-royal-blue: #4169E1;
   --color-cobalt-blue: #1F4FE6;
   --color-electric-blue: #008DF1;
-  --color-cyan-accent: #00C9C8;
+  --color-light-cream: #FFF8E7;
+  --color-ink: #111827;
   --color-white: #FFFFFF;
   --color-soft-bg: #F7F9FC;
 
@@ -123,9 +133,9 @@ These are used for semantic UI feedback across all BUDE MADE touchpoints.
   --color-neutral: #647488;
 
   /* Gradients */
-  --gradient-bude-flow: linear-gradient(135deg, #00C9C8 0%, #008DF1 50%, #1F4FE6 100%);
-  --gradient-midnight-depth: linear-gradient(180deg, rgba(30, 41, 59, 0.7) 0%, rgba(6, 29, 46, 0.95) 100%);
-  --gradient-app-icon: linear-gradient(180deg, #008DF1 0%, #061D2E 100%);
+  --gradient-bude-flow: linear-gradient(135deg, #4169E1 0%, #008DF1 50%, #1F4FE6 100%);
+  --gradient-royal-depth: linear-gradient(180deg, rgba(30, 41, 59, 0.7) 0%, rgba(65, 105, 225, 0.95) 100%);
+  --gradient-app-icon: linear-gradient(180deg, #008DF1 0%, #4169E1 100%);
 }
 ```
 

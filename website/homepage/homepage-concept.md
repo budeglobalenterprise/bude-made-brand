@@ -60,7 +60,7 @@ Full wireframe and design specification for the BUDE MADE marketplace homepage, 
 - **Background:** White `#FFFFFF` with subtle bottom border `#E2E8F0`
 - **Logo:** BUDE MADE symbol + wordmark, 32px height
 - **Links:** `Explore` | `Digital` | `Custom Made` | `Maker Launch` | `Makers`
-  - Font: Poppins Medium, 14pt, Midnight Navy `#061D2E`
+  - Font: Poppins Medium, 14pt, Ink `#111827`
   - Active state: Electric Blue `#008DF1` with 2px bottom border
 - **Search:** Expandable icon → search field, "Search anything..." placeholder
 - **Sign In:** Poppins Medium, 14pt
@@ -70,12 +70,12 @@ Full wireframe and design specification for the BUDE MADE marketplace homepage, 
 - **Height:** ~600px (responsive)
 - **Background:** Soft Background `#F7F9FC`
 - **Left Column (Text):**
-  - Headline: Poppins Bold, 56pt, Midnight Navy `#061D2E`
+  - Headline: Poppins Bold, 56pt, Ink `#111827`
   - "Download it." colored Cobalt Blue `#1F4FE6`
   - "Get it made." colored Electric Blue `#008DF1`
   - Subtext: Inter Regular, 18pt, `#64748B`
   - Buttons:
-    - `Explore` — Outlined, 1px Midnight Navy border, 12px/24px padding
+    - `Explore` — Outlined, 1px Royal Blue border, 12px/24px padding
     - `Get Something Made` — Bude Flow gradient fill, white text
 - **Right Column (Visual):**
   - 3D Hero Mark, ~400px height, floating with subtle shadow/glow
@@ -88,7 +88,7 @@ Full wireframe and design specification for the BUDE MADE marketplace homepage, 
   - Border-radius: 12px
   - Padding: 24px
   - Icon: 32px, Electric Blue `#008DF1`
-  - Title: Poppins SemiBold, 18pt, Midnight Navy
+  - Title: Poppins SemiBold, 18pt, Ink
   - Description: Inter Regular, 14pt, `#64748B`
   - Hover: Subtle shadow elevation + border color transitions to Electric Blue
 
