@@ -36,7 +36,19 @@ The BUDE MADE color architecture balances industrial precision, confident royal-
 - **CMYK:** `0, 3, 9, 0`
 - **Role:** Highlights, accent words, prices and secondary text on Royal Blue, and soft glow effects.
 
-### 4a. Ink (Typography)
+### 4a. Interface Blue (Websites and Apps)
+- **HEX:** `#0066CC`
+- **RGB:** `0, 102, 204`
+- **HSL:** `210°, 100%, 40%`
+- **Role:** Links, primary buttons and active states on websites and in apps. Chosen by the owner on 2026-12-23 in place of Cobalt Blue for interfaces. The logo files keep their own blues.
+
+### 4b. Terracotta (Secondary)
+- **HEX:** `#C2410C`
+- **RGB:** `194, 65, 12`
+- **HSL:** `17°, 88%, 40%`
+- **Role:** The second colour, chosen by the owner on 2026-12-23. Small headings, one highlighted phrase, step numbers and "Get it made" buttons, often on Light Cream. Not for errors, and not for other buttons.
+
+### 4c. Ink (Typography)
 - **HEX:** `#111827`
 - **RGB:** `17, 24, 39`
 - **HSL:** `221°, 39%, 11%`
@@ -105,6 +117,8 @@ These are used for semantic UI feedback across all BUDE MADE touchpoints.
 ## ♿ Accessibility & Contrast Standards
 
 - White (`#FFFFFF`) on Royal Blue (`#4169E1`): **Contrast Ratio 4.9:1 (AA Pass)**
+- White on Interface Blue (`#0066CC`): **Contrast Ratio 5.6:1 (AA Pass)**
+- White on Terracotta (`#C2410C`): **Contrast Ratio 5.2:1 (AA Pass)**
 - Light Cream (`#FFF8E7`) on Royal Blue: **Contrast Ratio 4.6:1 (AA Pass)**
 - Ink (`#111827`) on Soft Background (`#F7F9FC`): **Contrast Ratio 16.8:1 (AAA Pass)**
 - Error Red (`#EF4444`) on White: **Contrast Ratio 3.9:1 (AA Large Text Pass)**
@@ -121,6 +135,8 @@ These are used for semantic UI feedback across all BUDE MADE touchpoints.
   --color-cobalt-blue: #1F4FE6;
   --color-electric-blue: #008DF1;
   --color-light-cream: #FFF8E7;
+  --color-interface-blue: #0066CC;
+  --color-terracotta: #C2410C;
   --color-ink: #111827;
   --color-white: #FFFFFF;
   --color-soft-bg: #F7F9FC;
