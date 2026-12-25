@@ -1,0 +1,112 @@
+[
+  {
+    "key": "welcome",
+    "subject": "Welcome to the Bude Made newsletter",
+    "preheader": "What we send, how often, and how to stop it.",
+    "heading": "Thank you for signing up",
+    "intro": [
+      "Bude Made is a marketplace for things made by independent makers in India. You can buy a finished piece, or ask a maker to make one for you.",
+      "You will hear from us at most once a week: new pieces, how things are made, and stories from makers. Every email has an unsubscribe link at the bottom."
+    ],
+    "points": [
+      "Find it: browse pieces that are printed after you order.",
+      "Get it made: upload a 3D model or describe an idea, and a maker confirms the price before you pay.",
+      "Show it: post a build story about something you made, finished or in progress."
+    ],
+    "cta": { "label": "Look around the shop", "path": "/" },
+    "closing": "Most makers deliver physical items within their own state. Set your pincode on the shop to see what can reach you."
+  },
+  {
+    "key": "desk",
+    "send_on": "2027-01-01 08:00",
+    "subject": "A calmer desk for 2027",
+    "preheader": "Four small pieces for pens, cables, cards and your laptop.",
+    "heading": "A calmer desk for 2027",
+    "intro": [
+      "Happy New Year. If tidying your desk is on your list this week, start with whatever you touch most often. For many of us that is pens, cables and memory cards."
+    ],
+    "items": [
+      { "slug": "voronoi-mesh-pen-and-pencil-caddy-4-compartment-organic-lattice-desk-organizer", "name": "Voronoi pen caddy", "text": "Four compartments in an open lattice, so pens, markers and brushes stay sorted. About 10 x 10 x 11 cm." },
+      { "slug": "modular-cable-organizer-and-phone-dock-desk-charging-stand-with-cable-slots", "name": "Cable organiser and phone dock", "text": "Holds your phone upright while it charges, with slots along the base for USB cables." },
+      { "slug": "sd-card-and-usb-drive-desk-organizer-holder-for-memory-cards-and-pen-drives", "name": "SD card and USB drive block", "text": "Rows of slots for SD cards, microSD cards and pen drives, so the right one is easy to find." },
+      { "slug": "ergonomic-foldable-laptop-stand-adjustable-height-riser-for-work-from-home", "name": "Foldable laptop stand", "text": "Raises and tilts the screen, then folds flat for a backpack. For laptops up to 15.6 inches and about 2.5 kg." }
+    ],
+    "cta": { "label": "See everyday useful pieces", "path": "/tag/everyday-utility" }
+  },
+  {
+    "key": "pongal",
+    "send_on": "2027-01-07 08:00",
+    "subject": "Pongal gifts, made after you order",
+    "preheader": "Pongal is on 15 January. Here is how long each piece takes to make.",
+    "heading": "Pongal gifts, made after you order",
+    "intro": [
+      "Pongal is on Friday, 15 January. These pieces are printed after you order, so making time matters. The days shown are for making only, and delivery comes on top.",
+      "If you need something by Pongal, ask the maker on WhatsApp right after you order. If the date is not possible, it is better to know at once."
+    ],
+    "items": [
+      { "slug": "rangoli-stencil-set-pack-of-6", "name": "Kolam and rangoli stencils, pack of 6", "text": "Lay one down and sprinkle powder through the cut-outs. Wash and use again. Each is about 15 cm across." },
+      { "slug": "personalised-name-puzzle-for-kids-wooden-look-letter-puzzle-board", "name": "Name puzzle for children", "text": "Each letter of a child's name lifts out of the board. For ages 3 and up, with supervision." },
+      { "slug": "tamil-alphabet-learning-tiles-uyir-ezhuthukkal-set-of-12", "name": "Tamil letter tiles", "text": "The twelve uyir ezhuthukkal as raised tiles to trace, sort and arrange. For ages 3 and up, with supervision." },
+      { "slug": "chennai-skyline-silhouette-desk-decor-stand", "name": "Chennai skyline", "text": "Central Station, the LIC Building and the Marina lighthouse in one layered silhouette. About 25 cm wide." }
+    ],
+    "cta": { "label": "See personalised gifts", "path": "/tag/personalised-gifts" }
+  },
+  {
+    "key": "pricing",
+    "send_on": "2027-01-14 08:00",
+    "subject": "How a 3D print is priced",
+    "preheader": "Why 20% infill does not mean a fifth of the plastic.",
+    "heading": "How a 3D print is priced",
+    "intro": [
+      "Two prints of the same size can have quite different prices. This is what goes into an estimate on Bude Made."
+    ],
+    "points": [
+      "Material: the weight of plastic, plus the maker's allowance for waste.",
+      "Machine time: the estimated printing hours at the maker's hourly rate.",
+      "Finish and setup: any extra finishing you choose, and the fixed cost of starting a job. Setup is charged once per order, so the price per piece usually falls when you order several."
+    ],
+    "paragraphs": [
+      "Infill surprises people. The walls, top and bottom are solid whatever you choose. Our estimate counts them as a quarter of the model, so 20% infill comes to about 40% of the plastic of a solid part.",
+      "Layer height changes time, not weight. Layers of 0.1 mm take twice as long as layers of 0.2 mm.",
+      "Have a model of your own? Upload it and choose a material and finish. The maker checks the file and confirms the price before you pay. Before you upload, check the units: a model read as centimetres instead of millimetres is 10 times larger each way."
+    ],
+    "cta": { "label": "Read the full guide", "path": "/guides/how-a-3d-print-is-priced" },
+    "cta2": { "label": "Upload a model", "path": "/get-it-made/3d" },
+    "closing": "Most makers deliver physical items within their own state."
+  },
+  {
+    "key": "garden",
+    "send_on": "2027-01-21 08:00",
+    "subject": "For the balcony and the kitchen window",
+    "preheader": "Herb pots, wall planters, plant labels and a bird feeder.",
+    "heading": "For the balcony and the kitchen window",
+    "intro": [
+      "You do not need a garden to grow coriander. A windowsill with some light is enough to begin."
+    ],
+    "items": [
+      { "slug": "self-watering-herb-garden-trio-three-pots-for-a-kitchen-window", "name": "Self-watering herb trio", "text": "Three pots draw water from one shared reservoir, so the soil stays evenly moist. About 36 cm long." },
+      { "slug": "hanging-wall-planter-pockets-set-of-2-vertical-garden-for-balconies", "name": "Wall planter pockets, set of 2", "text": "For money plants, succulents or herbs on a wall or railing. Each has a drainage hole. Keep them in shade or partial sun." },
+      { "slug": "custom-plant-labels-set-of-10-garden-markers-with-plant-names", "name": "Plant labels with your names, set of 10", "text": "Send the ten names on WhatsApp after you order. The maker confirms them before printing." },
+      { "slug": "hanging-bird-feeder-seed-feeder-for-balcony-and-garden", "name": "Hanging bird feeder", "text": "A roof keeps the seed dry, and there are perches for small birds. Hang it in shade or partial sun." }
+    ],
+    "cta": { "label": "See all garden pieces", "path": "/tag/garden" }
+  },
+  {
+    "key": "gifts",
+    "send_on": "2027-01-28 08:00",
+    "subject": "Made for one person",
+    "preheader": "Gifts with a name or a photo, in good time for Valentine's Day.",
+    "heading": "Made for one person",
+    "intro": [
+      "A gift with someone's name on it cannot come from a shelf. Each of these is made after you send the name or photo on WhatsApp.",
+      "Valentine's Day is on Sunday, 14 February, so there is still time to choose."
+    ],
+    "items": [
+      { "slug": "custom-photo-lithophane-night-lamp", "name": "Photo night lamp", "text": "It looks plain until the light comes on, and then your photo appears. Runs on USB." },
+      { "slug": "personalised-home-name-board", "name": "Home name board", "text": "Your family name in raised Tamil or English letters. You see a preview before it is printed. For a covered entrance." },
+      { "slug": "personalised-desk-name-plate", "name": "Desk name plate", "text": "A name and an optional title in two colours. You see a preview before it is printed." },
+      { "slug": "personalised-name-keychain", "name": "Name keychain", "text": "A name or short word in raised letters on a metal ring. The quickest of the four to make." }
+    ],
+    "cta": { "label": "See all personalised gifts", "path": "/tag/personalised-gifts" }
+  }
+]

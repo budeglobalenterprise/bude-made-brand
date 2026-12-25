@@ -1,0 +1,57 @@
+[
+  {
+    "key": "new-listings",
+    "when": "A maker has published several new pieces",
+    "subject": "[Number] new pieces from [maker]",
+    "preheader": "[The one that stands out, in a few words].",
+    "heading": "New from [maker]",
+    "intro": ["[One or two sentences: what connects these pieces, or why the maker made them.]"],
+    "items_hint": "3 or 4 listings, each with one checked fact: a size, what it holds, or how it works.",
+    "cta": "See what is new",
+    "push": { "title": "New: [piece]", "body": "[What it does, one fact.] [State] only." }
+  },
+  {
+    "key": "festival",
+    "when": "About 8 days before a festival, never on the day",
+    "subject": "[Festival] gifts, made after you order",
+    "preheader": "[Festival] is on [date]. Here is how long each piece takes to make.",
+    "heading": "[Festival] gifts, made after you order",
+    "intro": ["[Festival] is on [day, date]. The days shown are for making only, and delivery comes on top. If you need something by then, ask the maker right after you order."],
+    "items_hint": "Leave out any piece that needs more days than are left. On the day itself, send a greeting and sell nothing.",
+    "cta": "See gifts",
+    "push": { "title": "[Festival] gifts, made after you order", "body": "[X] to [Y] days to make, and delivery is extra. [State] only." }
+  },
+  {
+    "key": "maker-story",
+    "when": "A real build story is live and its author has agreed",
+    "subject": "How [maker] made [thing]",
+    "preheader": "[The problem they had to solve].",
+    "heading": "How [maker] made [thing]",
+    "intro": ["[What they wanted to make, and why.]", "[What went wrong or had to change.]", "[What they would do differently.]"],
+    "items_hint": "No products. Use the maker's own words, and real pictures from the story.",
+    "cta": "Read the whole story",
+    "push": { "title": "How [maker] made [thing]", "body": "[The problem in one short sentence.]" }
+  },
+  {
+    "key": "guide",
+    "when": "A new guide is published",
+    "subject": "[The question the guide answers]",
+    "preheader": "[The most surprising fact in it].",
+    "heading": "[The question the guide answers]",
+    "intro": ["[Who has this problem.]", "[The answer in two or three sentences, so the email is useful without a click.]"],
+    "items_hint": "No products. End with where to use what they learned.",
+    "cta": "Read the full guide",
+    "push": { "title": "[The surprising fact]", "body": "[One line of explanation.] The guide shows why." }
+  },
+  {
+    "key": "contest",
+    "when": "A contest is open, with its rules page live",
+    "subject": "Design contest: [theme]",
+    "preheader": "Entries close on [date]. [Prize, exactly as in the rules].",
+    "heading": "Design contest: [theme]",
+    "intro": ["[What to design, and who can enter.]", "Entries close on [day, date, time]. [How the winner is chosen.] [Prize, exactly as in the rules.]"],
+    "items_hint": "Copy dates and prizes from the rules page. Never add a prize or extend a date in an email.",
+    "cta": "Read the rules and enter",
+    "push": { "title": "Design contest: [theme]", "body": "Entries close on [date]. Read the rules before you start." }
+  }
+]
