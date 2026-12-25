@@ -24,6 +24,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -216,12 +217,20 @@ def check(month: str, listings: dict) -> None:
         wants_friday = push["cadence"] == "Weekly"
         if wants_friday != (datetime.fromisoformat(push["send_on"]).weekday() == 4):
             problems.append(f"{where}: Weekly items go out on Fridays, and only they do")
-    for path in sorted(paths):
+
+    def opens(path):
+        started = time.monotonic()
         try:
             fetch(SHOP + path)
-        except urllib.error.HTTPError as error:
-            problems.append(f"{path} answers {error.code}")
-        time.sleep(1)  # The shop fails under many uncached product pages a minute.
+        except (urllib.error.URLError, TimeoutError) as error:
+            return f"{path} does not open: {error}"
+        finally:
+            time.sleep(1)  # The shop fails under many uncached product pages a minute.
+        if time.monotonic() - started > 9:
+            print(f"slow, {time.monotonic() - started - 1:.0f}s: {path}")
+
+    with ThreadPoolExecutor(3) as pool:
+        problems.extend(filter(None, pool.map(opens, sorted(paths))))
     print(f"{len(emails)} emails, {len(pushes)} pushes, {len(paths)} pages checked")
     if problems:
         sys.exit("\n".join(["Problems:", *problems]))
