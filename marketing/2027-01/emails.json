@@ -65,6 +65,10 @@
       "Machine time: the estimated printing hours at the maker's hourly rate.",
       "Finish and setup: any extra finishing you choose, and the fixed cost of starting a job. Setup is charged once per order, so the price per piece usually falls when you order several."
     ],
+    "chart": {
+      "title": "Plastic used, compared with a solid part",
+      "rows": [["Solid part", "100%", 100], ["Part with 20% infill", "about 40%", 40]]
+    },
     "paragraphs": [
       "Infill surprises people. The walls, top and bottom are solid whatever you choose. Our estimate counts them as a quarter of the model, so 20% infill comes to about 40% of the plastic of a solid part.",
       "Layer height changes time, not weight. Layers of 0.1 mm take twice as long as layers of 0.2 mm.",

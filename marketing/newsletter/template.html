@@ -6,23 +6,26 @@
 <meta name="color-scheme" content="light">
 <title>{{ .Campaign.Subject }}</title>
 </head>
-<body style="margin:0;padding:0;background:#eef2fb;color:#111827;font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.55">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#eef2fb">
-<tr><td align="center" style="padding:20px 10px">
-<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:#ffffff;border-radius:12px;overflow:hidden">
-<tr><td style="padding:18px 32px;background:#ffffff">
-<a href="https://shop.budeglobal.in/"><img src="https://shop.budeglobal.in/bude-made-logo.png" width="150" alt="Bude Made" style="display:block;width:150px;height:auto;border:0"></a>
-</td></tr>
-<tr><td style="padding:30px 32px;background:#4169E1;color:#ffffff">
-<h1 style="margin:0;font-family:Poppins,Arial,Helvetica,sans-serif;font-size:28px;line-height:1.2;color:#ffffff">{{ .Campaign.Subject }}</h1>
-</td></tr>
-<tr><td style="padding:28px 32px 16px;background:#ffffff;color:#111827">
+<body style="margin:0;padding:0;background:#F7F9FC;color:#111827;font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.55">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#F7F9FC">
+<tr><td align="center">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background:#ffffff">
+<tr><td style="background:#ffffff;color:#111827;text-align:left">
 {{ template "content" . }}
 </td></tr>
-<tr><td style="padding:20px 32px 26px;background:#f5f7fd;color:#4b5563;font-size:13px">
-<p style="margin:0 0 8px"><strong>Bude Made</strong>. Find it. Download it. Get it made.</p>
-<p style="margin:0 0 8px">You get this because you signed up on shop.budeglobal.in and confirmed your address. We send at most one email a week.</p>
-<p style="margin:0"><a href="{{ UnsubscribeURL }}" style="color:#0066CC">Unsubscribe</a> &nbsp; <a href="{{ MessageURL }}" style="color:#0066CC">Open in a browser</a> &nbsp; <a href="https://shop.budeglobal.in/legal/privacy" style="color:#0066CC">Privacy</a></p>
+<tr><td style="padding:32px 24px 34px;background:#F7F9FC;border-top:5px solid #4169E1;color:#111827;font-size:15px;line-height:1.55;text-align:left">
+[brand]
+<p style="font-family:Poppins,Arial,Helvetica,sans-serif;margin:18px 0 20px;color:#111827;font-size:20px;line-height:1.35;font-weight:bold">Find it. Download it. Get it made.</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-size:15px;line-height:1.55">
+<tr><td width="50%" valign="top" style="padding:0 12px 14px 0"><a href="https://shop.budeglobal.in/?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=footer" style="color:#0066CC;font-weight:bold;text-decoration:none">Visit the shop</a></td><td width="50%" valign="top" style="padding:0 12px 14px 0"><a href="https://shop.budeglobal.in/enquire?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=footer" style="color:#0066CC;font-weight:bold;text-decoration:none">Get it made</a></td></tr>
+<tr><td width="50%" valign="top" style="padding:0 12px 14px 0"><a href="https://shop.budeglobal.in/guides?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=footer" style="color:#0066CC;font-weight:bold;text-decoration:none">Read our guides</a></td><td width="50%" valign="top" style="padding:0 12px 14px 0"><a href="https://shop.budeglobal.in/makers?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=footer" style="color:#0066CC;font-weight:bold;text-decoration:none">Meet the makers</a></td></tr>
+</table>
+<div style="height:8px;line-height:8px;font-size:1px">&nbsp;</div>
+[social]
+<div style="border-top:1px solid #E2E8F0;height:18px;line-height:18px;font-size:1px">&nbsp;</div>
+<p style="margin:0 0 8px;font-size:13px;color:#4b5563">You get this because you signed up on <a href="https://shop.budeglobal.in/" style="color:#4b5563;text-decoration:none">shop.budeglobal.in</a> and confirmed your address. We send at most one email a week.</p>
+<p style="margin:0 0 14px;font-size:13px;color:#4b5563">Bude Made, Coimbatore, Tamil Nadu 641015, India</p>
+<p style="margin:0;font-size:13px"><a href="{{ UnsubscribeURL }}" style="color:#0066CC">Unsubscribe</a> &nbsp;&nbsp; <a href="{{ MessageURL }}" style="color:#0066CC">Open in a browser</a> &nbsp;&nbsp; <a href="https://shop.budeglobal.in/legal/privacy" style="color:#0066CC">Privacy</a></p>
 </td></tr>
 </table>
 </td></tr>

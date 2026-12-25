@@ -4,6 +4,10 @@
 - `reusable.json`: five starting points (new listings, festival, maker story, guide, contest). Text in
   [brackets] is for you to fill in.
 - `template.html`: the design around every email.
+- `listmonk-email-templates/`, `listmonk-static/`: the confirmation email and the social icons. They live in
+  `/opt/listmonk/static` on the server, and must be copied back after a listmonk upgrade.
+- Social links: `SOCIAL` in `newsletter.py`. WhatsApp goes through `shop.budeglobal.in/whatsapp`, whose target
+  is in the shop's `src/lib/social.ts`.
 - `excluded-listings.txt`: listings to leave out until their claims are checked.
 - `newsletter.py`: builds, checks, loads, schedules and cancels. Run it without arguments for help.
 
