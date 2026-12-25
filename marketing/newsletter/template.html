@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>{{ .Campaign.Subject }}</title>
+</head>
+<body style="margin:0;padding:0;background:#eef2fb;color:#111827;font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.55">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#eef2fb">
+<tr><td align="center" style="padding:20px 10px">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:#ffffff;border-radius:12px;overflow:hidden">
+<tr><td style="padding:18px 32px;background:#ffffff">
+<a href="https://shop.budeglobal.in/"><img src="https://shop.budeglobal.in/bude-made-logo.png" width="150" alt="Bude Made" style="display:block;width:150px;height:auto;border:0"></a>
+</td></tr>
+<tr><td style="padding:30px 32px;background:#4169E1;color:#ffffff">
+<h1 style="margin:0;font-family:Poppins,Arial,Helvetica,sans-serif;font-size:28px;line-height:1.2;color:#ffffff">{{ .Campaign.Subject }}</h1>
+</td></tr>
+<tr><td style="padding:28px 32px 16px;background:#ffffff;color:#111827">
+{{ template "content" . }}
+</td></tr>
+<tr><td style="padding:20px 32px 26px;background:#f5f7fd;color:#4b5563;font-size:13px">
+<p style="margin:0 0 8px"><strong>Bude Made</strong>. Find it. Download it. Get it made.</p>
+<p style="margin:0 0 8px">You get this because you signed up on shop.budeglobal.in and confirmed your address. We send at most one email a week.</p>
+<p style="margin:0"><a href="{{ UnsubscribeURL }}" style="color:#0066CC">Unsubscribe</a> &nbsp; <a href="{{ MessageURL }}" style="color:#0066CC">Open in a browser</a> &nbsp; <a href="https://shop.budeglobal.in/legal/privacy" style="color:#0066CC">Privacy</a></p>
+</td></tr>
+</table>
+</td></tr>
+</table>
+{{ TrackView }}
+</body>
+</html>
